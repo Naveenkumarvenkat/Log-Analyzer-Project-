@@ -1,2 +1,13 @@
-# Log-Analyzer-Project-
-Developed a multithreaded Java-based Log Analyzer CLI tool that processes server logs, performs time-based traffic analysis, identifies high-usage endpoints through sorting, and detects error-prone APIs for efficient log analytics.
+# Log Analyzer (Java)
+
+A CLI tool to analyze server logs using Java.
+
+## Features
+- Multithreading
+- Time-based analysis
+- Sorted endpoint usage
+- Error detection
+
+## Run
+- Place log.txt
+- Run Main.java
